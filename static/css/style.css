@@ -1,0 +1,117 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&display=swap');
+
+/**
+GLOBAL STYLES
+**/
+body {
+    background-color: #C6E2E9;
+}
+
+h1 {
+    color: #002e4b;
+    font-family: "Lexend Deca" , sans-serif;
+    text-align: center;
+}
+
+h2 {
+    color: #002e4b;
+    font-family: "Lexend Deca" , sans-serif;
+    text-align: center;
+}
+
+
+li {
+    color: #002e4b;
+    font-family: "Lexend Deca" , sans-serif;
+    text-align: center;
+}
+
+
+p {
+    color: #002e4b;
+    font-family: "Lexend Deca" , sans-serif;
+    text-align: center;
+}
+
+
+a {
+    color: #002e4b;
+    font-family: "Lexend Deca" , sans-serif;
+    text-align: center;
+}
+
+.topnav {
+    background-color: #4a9ab3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    gap: 0; /* no space between items */
+    border-radius: 30px;
+}
+
+
+.topnav a {
+    display: inline-block;
+    margin: 0;
+    padding: 14px 16px;
+    font-size: 17px;
+    text-decoration: none;
+    color: #000000;
+    background-color: transparent;
+    border-radius: 30px;
+}
+
+  
+  /* Change the color of links on hover */
+  .topnav a:hover {
+    background-color: #6cd5ff;
+    color: black;
+    border-radius: 30px;
+  }
+  
+  /* Add a color to the active/current link */
+  .topnav a.active {
+    background-color: #63b0cd;
+    color: rgb(0, 0, 0);
+    border-radius: 30px;
+  }
+
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 80%; 
+    height: auto; 
+    border-radius: 20px; 
+}
+
+.hairstyle-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    padding: 20px;
+    justify-items: center;
+    text-align: center;
+  }
+  
+  .hairstyle-item img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.2s;
+  }
+  
+  .hairstyle-item img:hover {
+    transform: scale(1.05);
+  }
+  
+  .hairstyle-item p {
+    margin-top: 8px;
+    font-weight: bold;
+    color: #333;
+    text-decoration: none;
+  }
+  

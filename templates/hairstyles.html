@@ -1,0 +1,16 @@
+{% extends 'layout.html' %}
+{% block content %}
+<div class="topnav">
+    <a href="/">Home</a>
+    <a class="active" href="/all_hairstyles">Hairstyles</a>
+</div>
+<h1>Hairstyle:</h1>
+<h2>{{ hairstyle[1] }}</h2>
+<h1>Length:</h1>
+<h2>{{ hairstyle[2] }}</h2>
+{% if hairstyle[3] %}
+  <img src="{{ url_for('static', filename='images/' + hairstyle[3]) }}">
+{% else %}
+  <p>No image found</p>
+{% endif %}
+{% endblock %}

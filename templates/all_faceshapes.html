@@ -1,0 +1,16 @@
+{% extends 'layout.html' %}
+{% block content %}
+<div class="topnav">
+  <a href="/">Home</a>
+  <a href="/all_hairstyles">Hairstyles</a>
+  <a class="active" href="/faceshapes">Finder</a>
+</div>
+
+<h1>Choose Your Face Shape</h1>
+
+<ul>
+  {% for f in faceshapes %}
+    <li><a href="/faceshape/{{ f[0] }}">{{ f[1] }}</a></li>
+  {% endfor %}
+</ul>
+{% endblock %}
